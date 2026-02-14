@@ -3,7 +3,7 @@
 **ProConnect** is a feature-rich social media and collaboration platform inspired by **Instagram**, **Twitter**, and **LinkedIn**, built specifically for **internal networking among interns, students, and team members**.  
 It unifies **professional networking**, **real-time communication**, and **interactive entertainment** into a single ecosystem.
 
-🔗 **Repository:** https://github.com/Shankar-Sala/ProConnect
+🔗 **Repository:** (https://github.com/NishanthGowda007/ProConnect.git)
 
 ---
 
@@ -101,25 +101,6 @@ This fragmented experience leads to inefficiency and context switching.
 ## 📂 Project Status
 
 🚧 **Under active development**
-
----
-
-## 🤝 Contributors
-
-Thanks to all the contributors who help improve **ProConnect** 🚀
-
-- **Shankar Sala** — Project Owner & Developer  
-  🔗 https://github.com/Shankar-Sala  
-
-- **Aryan** — Contributor  
-  🔗 https://github.com/Aryannn74  
-
----
-
-## 👨‍💻 Author
-
-**Shankar Sala**  
-🔗 GitHub: https://github.com/Shankar-Sala
 
 ---
 
